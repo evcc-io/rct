@@ -63,14 +63,15 @@ type Identifier uint32
 const (
 	// power
 	//
-	SolarGenAPowerW  Identifier = 0xB5317B78 // float32
-	SolarGenBPowerW  Identifier = 0xAA9AA253 // float32
-	BatteryPowerW    Identifier = 0x400f015b // float32, positive = discharge, negative = charge
-	InverterACPowerW Identifier = 0xDB2D69AE // float32
-	RealPowerW       Identifier = 0x4E49AEC5 // float32
-	TotalGridPowerW  Identifier = 0x91617C58 // float32, positive = taken from grid, negative = feed into grid
-	BatterySoC       Identifier = 0x959930BF // float32, range 0 ... 1
-	S0ExternalPowerW Identifier = 0xE96F1844 // float32
+	SolarGenAPowerW     Identifier = 0xB5317B78 // float32
+	SolarGenBPowerW     Identifier = 0xAA9AA253 // float32
+	BatteryPowerW       Identifier = 0x400f015b // float32, positive = discharge, negative = charge
+	InverterACPowerW    Identifier = 0xDB2D69AE // float32
+	InverterMaxACPowerW Identifier = 0x9A67600D // float32
+	RealPowerW          Identifier = 0x4E49AEC5 // float32
+	TotalGridPowerW     Identifier = 0x91617C58 // float32, positive = taken from grid, negative = feed into grid
+	BatterySoC          Identifier = 0x959930BF // float32, range 0 ... 1
+	S0ExternalPowerW    Identifier = 0xE96F1844 // float32
 
 	// current
 	//
@@ -135,14 +136,15 @@ const (
 var identifiersToString = map[Identifier]string{
 	// power
 	//
-	SolarGenAPowerW:  "Solar generator A power [W]",
-	SolarGenBPowerW:  "Solar generator B power [W]",
-	BatteryPowerW:    "Battery power [W]",
-	InverterACPowerW: "Inverter AC power [W]",
-	RealPowerW:       "Real power [W]",
-	TotalGridPowerW:  "Total grid power [W]",
-	BatterySoC:       "Battery state of charge",
-	S0ExternalPowerW: "S0 external power [W]",
+	SolarGenAPowerW:     "Solar generator A power [W]",
+	SolarGenBPowerW:     "Solar generator B power [W]",
+	BatteryPowerW:       "Battery power [W]",
+	InverterACPowerW:    "Inverter AC power [W]",
+	InverterMaxACPowerW: "Inverter max. AC power [W]",
+	RealPowerW:          "Real power [W]",
+	TotalGridPowerW:     "Total grid power [W]",
+	BatterySoC:          "Battery state of charge",
+	S0ExternalPowerW:    "S0 external power [W]",
 
 	// current
 	//
